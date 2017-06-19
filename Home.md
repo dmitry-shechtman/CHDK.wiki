@@ -1,1 +1,1 @@
-Welcome to the CHDK wiki!
+[[Modular Localization proposal]]
