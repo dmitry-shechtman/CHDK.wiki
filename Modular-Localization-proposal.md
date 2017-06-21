@@ -15,7 +15,6 @@
 1. Store MSPs in A/CHDK/LANG/*XX*/*yyyyyyyy*.LNG.
 1. Embed MSPs in the module at compilation time.
 1. Load MSPs on demand.
-1. Unload MSPs along with the module.
 
 <sup>1</sup> UIDs 1-4 are reserved to module types as follows:
    1. Extensions
